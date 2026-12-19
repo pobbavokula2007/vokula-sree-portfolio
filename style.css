@@ -16,3 +16,319 @@
 .skill-card,.project-card,.fact-card{box-shadow:0 8px 28px rgba(0,0,0,.10)}
 .project-content p{min-height:98px}
 @media(max-width:680px){.project-content p{min-height:0}}
+
+
+
+/* Simple student portfolio design */
+
+:root {
+  --bg: #ffffff;
+  --panel: #f7f7f7;
+  --panel-2: #eeeeee;
+  --text: #222222;
+  --line: #dddddd;
+}
+
+body {
+  background: #ffffff !important;
+  color: #222222 !important;
+  font-family: Arial, sans-serif !important;
+}
+
+.hero {
+  min-height: auto !important;
+  display: block !important;
+  padding-top: 70px;
+  padding-bottom: 50px;
+}
+
+.hero-visual {
+  display: none !important;
+}
+
+.intro-strip {
+  background: #f5f5f5 !important;
+}
+
+.skill-card,
+.project-card,
+.fact-card,
+.visual-card {
+  background: #f7f7f7 !important;
+  box-shadow: none !important;
+  border: 1px solid #dddddd !important;
+  border-radius: 5px !important;
+  transform: none !important;
+}
+
+.project-card:hover,
+.skill-card:hover {
+  transform: none !important;
+}
+
+h1, h2, h3, p {
+  font-family: Arial, sans-serif !important;
+  color: #222222;
+}
+
+a {
+  color: #245b9b !important;
+}
+
+button {
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
+section {
+  background: #ffffff;
+}
+
+@media (max-width: 680px) {
+  .hero {
+    padding-top: 35px;
+  }
+}
+
+/* Improve section backgrounds and text visibility */
+
+section,
+.contact-section,
+.education-section {
+  background: #ffffff !important;
+  color: #222222 !important;
+}
+
+.selected-work,
+.contact-section,
+.education-section,
+.intro-strip {
+  background: #ffffff !important;
+}
+
+.skill-card,
+.project-card,
+.fact-card,
+.visual-card,
+.education-card,
+.contact-card {
+  background: #f7f7f7 !important;
+  border: 1px solid #dddddd !important;
+  box-shadow: none !important;
+}
+
+/* Make all text darker and easier to read */
+
+body,
+h1, h2, h3, h4,
+p, span, li,
+label {
+  color: #222222 !important;
+}
+
+small,
+.muted,
+.section-description,
+.project-content p {
+  color: #555555 !important;
+}
+
+a {
+  color: #174f8a !important;
+}
+
+/* Keep section headings clear */
+
+section h2 {
+  color: #111111 !important;
+  font-weight: 700;
+}
+
+
+
+
+/* Make contact section simple and clean */
+
+.contact-section {
+  background: #ffffff !important;
+  color: #222222 !important;
+}
+
+.contact-panel {
+  background: #f7f7f7 !important;
+  background-image: none !important;
+  border: 1px solid #dddddd !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+/* Remove the glowing circle */
+.contact-orb {
+  display: none !important;
+}
+
+/* Make heading clearly visible */
+.contact-panel h2 {
+  color: #222222 !important;
+}
+
+.gradient-text {
+  background: none !important;
+  background-image: none !important;
+  color: #222222 !important;
+  -webkit-text-fill-color: #222222 !important;
+  text-shadow: none !important;
+}
+
+/* Contact paragraph */
+.contact-copy {
+  color: #444444 !important;
+}
+
+/* Say hello button */
+.contact-panel .button-primary {
+  background: #245b9b !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 1px solid #245b9b !important;
+  box-shadow: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+/* Contact details */
+.contact-details,
+.contact-row {
+  background: #ffffff !important;
+  color: #222222 !important;
+  box-shadow: none !important;
+}
+
+.contact-row span,
+.contact-row p {
+  color: #333333 !important;
+}
+
+.contact-row a {
+  color: #245b9b !important;
+}
+
+
+
+/* Simple and readable footer */
+
+footer {
+  background: #f5f5f5 !important;
+  background-image: none !important;
+  color: #222222 !important;
+  border-top: 1px solid #dddddd !important;
+  box-shadow: none !important;
+  animation: none !important;
+  text-align: center;
+  padding: 22px 15px;
+}
+
+footer p,
+footer span,
+footer a {
+  color: #333333 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+footer a {
+  color: #245b9b !important;
+}
+
+footer::before,
+footer::after {
+  display: none !important;
+}
+
+
+
+/* Balanced home page layout */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-copy {
+  max-width: 600px;
+}
+
+.hero-visual {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 390px;
+}
+
+.visual-card {
+  width: 340px;
+  max-width: 100%;
+}
+
+.monogram {
+  font-size: 100px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hero-visual {
+    min-height: 300px;
+    margin-top: 15px;
+  }
+}
+
+
+
+/* Force the home section into two columns */
+
+#home {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr) !important;
+  align-items: center !important;
+  gap: 40px !important;
+}
+
+#home .hero-copy {
+  grid-column: 1 !important;
+  width: 100% !important;
+}
+
+#home .hero-visual {
+  display: flex !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  min-height: 380px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 768px) {
+  #home {
+    grid-template-columns: 1fr !important;
+  }
+
+  #home .hero-copy,
+  #home .hero-visual {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}

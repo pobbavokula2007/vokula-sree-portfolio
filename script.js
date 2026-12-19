@@ -37,10 +37,10 @@ document.getElementById('year').textContent = new Date().getFullYear();
 // Add your real GitHub URLs here before publishing. Leave a field blank until you have the correct link.
 // Example: 'https://github.com/your-username/your-repository'
 const githubLinks = {
-  profile: '',
+  profile: 'https://github.com/pobbavokula2007',
   credit: '',
-  heritage: '',
-  lifelink: ''
+  heritage: 'https://github.com/pobbavokula2007/hyderabad-house-price-prediction-',
+  lifelink: 'https://github.com/pobbavokula2007/LifeLink-AI'
 };
 
 const toast = document.getElementById('toast');
